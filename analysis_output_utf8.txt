@@ -1,0 +1,26 @@
+﻿Analyzing movie_ticket...                                       
+
+warning - Unused import: 'package:movie_ticket/screens/dashboard_home.dart' - lib\app.dart:2:8 - unused_import
+warning - Unused import: 'package:movie_ticket/screens/splash_screen.dart' - lib\app.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking_confirmation_screen.dart:83:43 - deprecated_member_use
+   info - The private field _currentIndex could be 'final' - lib\screens\edit_profile_screen.dart:12:7 - prefer_final_fields
+warning - The value of the field '_currentIndex' isn't used - lib\screens\edit_profile_screen.dart:12:7 - unused_field
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\edit_profile_screen.dart:286:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\offer_screen.dart:99:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:206:57 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\register_screen.dart:197:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\sensor_status_screen.dart:72:48 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\auth_service.dart:9:5 - avoid_print
+  error - Classes can only extend other classes - lib\services\sensor_service.dart:38:30 - extends_non_class
+  error - Too many positional arguments: 0 expected, but 1 found - lib\services\sensor_service.dart:44:28 - extra_positional_arguments
+  error - Undefined name 'state' - lib\services\sensor_service.dart:61:7 - undefined_identifier
+  error - Undefined name 'state' - lib\services\sensor_service.dart:61:15 - undefined_identifier
+  error - Undefined name 'mounted' - lib\services\sensor_service.dart:71:15 - undefined_identifier
+  error - Undefined name 'state' - lib\services\sensor_service.dart:72:13 - undefined_identifier
+  error - Undefined name 'state' - lib\services\sensor_service.dart:72:21 - undefined_identifier
+  error - Undefined name 'state' - lib\services\sensor_service.dart:79:7 - undefined_identifier
+  error - Undefined name 'state' - lib\services\sensor_service.dart:79:15 - undefined_identifier
+warning - The method doesn't override an inherited method - lib\services\sensor_service.dart:84:8 - override_on_non_overriding_member
+  error - The method 'dispose' isn't defined in a superclass of 'SensorNotifier' - lib\services\sensor_service.dart:87:11 - undefined_super_member
+  error - The function 'StateNotifierProvider' isn't defined - lib\services\sensor_service.dart:91:24 - undefined_function
+
